@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "org.finderworld/finderworld",
+  "title": "Finder World — Public Information Hub",
+  "description": "Public read-only MCP server for Finder World (finderworld.org), a Korean directory hub of 19 categories (18 portals): businesses and institutions in dental clinics, wedding venues, academies, travel, interior, public institutions and more, with public facts and live visit statistics. No authentication.",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://finderworld.org/mcp"
+    }
+  ]
+}
